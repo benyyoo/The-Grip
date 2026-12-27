@@ -1,0 +1,291 @@
+.layout {
+  display: flex;
+  align-items: stretch;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: var(--surface);
+}
+
+.sidebar {
+  flex: 0 0 34%;
+  min-width: 0;
+  max-height: 620px;
+  overflow: auto;
+  border-right: 1px solid var(--border);
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+}
+
+.filterBar {
+  padding: 12px;
+  background-color: var(--bg-soft);
+  border-bottom: 1px solid var(--border);
+}
+
+.routeBtn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 14px 16px;
+  background-color: var(--surface);
+  border: none;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  font-family: "Barlow", Arial, sans-serif;
+  cursor: pointer;
+}
+
+.routeBtn:hover {
+  background-color: var(--bg-soft);
+}
+
+.routeActive {
+  background-color: var(--accent-soft);
+}
+
+.routeBtn h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.routeMeta {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.viewport {
+  position: relative;
+  width: 100%;
+  height: 620px;
+  overflow: hidden;
+  background-color: var(--bg-soft);
+  cursor: move;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.stage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.tile {
+  position: absolute;
+  width: 256px;
+  height: 256px;
+  border: none;
+  z-index: 100;
+}
+
+.mountLabel {
+  position: absolute;
+  background-color: var(--map-overlay);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-left: -36px;
+  margin-top: 14px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  z-index: 300;
+}
+
+.pin {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  margin-left: -9px;
+  margin-top: -9px;
+  border-radius: 50%;
+  background-color: var(--pin);
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  z-index: 500;
+  padding: 0;
+}
+
+.pin:hover,
+.pinActive {
+  background-color: var(--accent);
+  box-shadow: 0 0 0 3px #FFFFFF, 0 2px 8px rgba(0, 0, 0, 0.5);
+  z-index: 600;
+}
+
+.gpxDot {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  margin-top: -3px;
+  border-radius: 50%;
+  background-color: var(--pin);
+  z-index: 400;
+}
+
+.controls {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 800;
+}
+
+.mapBtn {
+  display: inline-block;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 10px;
+  margin-right: 4px;
+  background-color: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  font-family: "Barlow", Arial, sans-serif;
+  font-weight: 500;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+}
+
+.mapBtn:hover {
+  background-color: var(--bg-soft);
+}
+
+.coords {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  z-index: 800;
+  background-color: var(--map-overlay);
+  color: var(--muted);
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+
+.routeCard {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  width: 360px;
+  max-width: 92%;
+  max-height: 440px;
+  overflow: auto;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.2);
+  z-index: 900;
+}
+
+.cardHeader {
+  position: relative;
+  padding-right: 32px;
+}
+
+.cardHeader h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.cardClose {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 32px;
+  height: 32px;
+  background-color: transparent;
+  border: none;
+  color: var(--muted);
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.cardClose:hover {
+  color: var(--text);
+}
+
+.kv {
+  margin: 12px 0;
+}
+
+.kvItem {
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 20px;
+  margin-bottom: 6px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.kvItem small {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.cardNote {
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.cardStatus {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 8px 0 12px 0;
+}
+
+.cardActions a,
+.cardActions button,
+.cardActions label {
+  margin-right: 6px;
+  margin-bottom: 6px;
+}
+
+@media (max-width: 800px) {
+  .layout {
+    flex-direction: column;
+  }
+  .main {
+    order: 1;
+  }
+  .sidebar {
+    order: 2;
+    flex: none;
+    max-height: 360px;
+    border-right: none;
+    border-top: 1px solid var(--border);
+  }
+  .viewport {
+    height: 420px;
+  }
+  .routeCard {
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+    width: auto;
+    max-width: none;
+    max-height: 62%;
+    padding: 14px;
+  }
+  .kvItem {
+    margin-right: 14px;
+    font-size: 16px;
+  }
+}

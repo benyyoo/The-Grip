@@ -1,0 +1,137 @@
+.hero {
+  background-color: var(--bg-soft);
+  background-image: url("/hero-mtb.jpg");
+  background-size: cover;
+  background-position: center 65%;
+  background-repeat: no-repeat;
+  border-bottom: 1px solid var(--border);
+  padding: 84px 0;
+}
+
+.heroCard {
+  max-width: 560px;
+  margin-left: auto;
+  background-color: var(--hero-panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 32px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.16);
+}
+
+.kicker {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 46px;
+  margin-bottom: 14px;
+}
+
+.accent {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.lead {
+  font-size: 17px;
+  color: var(--muted);
+  margin-top: 0;
+  margin-bottom: 22px;
+}
+
+.actions {
+  margin-bottom: 24px;
+}
+
+.actions a {
+  margin-right: 10px;
+  margin-bottom: 8px;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+
+.statBox {
+  min-width: 0;
+}
+
+.statNum {
+  display: block;
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.1;
+}
+
+.statBox small {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.quickLink {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 20px;
+  text-decoration: none;
+  color: var(--text);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.quickLink:hover {
+  border-color: var(--accent);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.quickLink h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.quickLink p {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.quickMore {
+  margin-top: auto;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--accent);
+}
+@media (max-width: 700px) {
+  .hero {
+    padding: 24px 0;
+    background-position: center;
+  }
+  .heroCard {
+    margin-left: 0;
+    padding: 20px;
+  }
+  .title {
+    font-size: 34px;
+  }
+  .lead {
+    font-size: 15px;
+  }
+  .statNum {
+    font-size: 24px;
+  }
+}

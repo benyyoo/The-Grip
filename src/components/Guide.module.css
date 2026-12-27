@@ -1,0 +1,12 @@
+.guide {
+  max-width: 760px;
+}
+
+.guide article {
+  margin-top: 24px;
+  line-height: 1.6;
+}
+
+.guide h3 {
+  margin-bottom: 6px;
+}

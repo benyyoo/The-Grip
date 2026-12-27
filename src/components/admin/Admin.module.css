@@ -1,0 +1,179 @@
+.wrap {
+  max-width: 980px;
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 12px;
+}
+
+.top h2 {
+  margin: 0;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.note {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 16px;
+}
+
+.login {
+  max-width: 420px;
+  margin: 0 auto;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.field {
+  display: block;
+  margin-bottom: 12px;
+  min-width: 0;
+}
+
+.field > span {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 10px 12px;
+  background-color: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  font-family: "Barlow", Arial, sans-serif;
+  font-size: 16px; /* 16px sprječava zumiranje na iPhone-u */
+}
+
+textarea.input {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 0;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 0 16px;
+}
+
+.span2 {
+  grid-column: 1 / -1;
+}
+
+.form {
+  background-color: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.form h3 {
+  margin-bottom: 14px;
+}
+
+.list {
+  display: grid;
+  gap: 8px;
+}
+
+.item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+.itemMain {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.itemMain strong {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.itemMain small {
+  color: var(--muted);
+}
+
+.priceInput {
+  width: 140px;
+  flex: 0 0 auto;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.error {
+  color: var(--tag-hard-text);
+  background-color: var(--tag-hard-bg);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 14px;
+  margin: 0 0 12px;
+}
+
+.ok {
+  color: var(--tag-beg-text);
+  background-color: var(--tag-beg-bg);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 14px;
+  margin: 0 0 12px;
+}
+
+.danger {
+  color: var(--tag-hard-text);
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 700px) {
+  .login {
+    padding: 18px;
+  }
+  .priceInput {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+}
